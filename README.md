@@ -1,4 +1,4 @@
-# Radio Browser (radio-browser)
+# Radio Browser
 
 <!-- API-EVANGELIST-PROVENANCE:BEGIN -->
 > ### About this repository
@@ -66,94 +66,158 @@
 
 Radio Browser is a free, community-driven directory of internet radio stations. The project publishes a public REST API exposing the full catalog of stations along with category aggregates (countries, states, languages, tags, codecs), click counting, voting, and station submission. Mirrors are discovered through a round-robin DNS pool (all.api.radio-browser.info) and the canonical server software (radiobrowser-api-rust) is released under AGPL-3.0, so anyone can self-host an additional mirror.
 
-**APIs.json:** [https://raw.githubusercontent.com/api-evangelist/radio-browser/refs/heads/main/apis.yml](https://raw.githubusercontent.com/api-evangelist/radio-browser/refs/heads/main/apis.yml)
+**Areas:** Music · Radio · Streaming · Open Source · Open Data · Community · Public APIs · AGPL
 
-## Scope
+## Radio Browser on APIs.io
 
-- **Type:** Index
+Everything profiled for Radio Browser is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/radio-browser/](https://apis.io/providers/radio-browser/)** — or go straight to one of the APIs or properties below.
 
-## Tags
+### APIs (4)
 
-- Music
-- Radio
-- Streaming
-- Open Source
-- Open Data
-- Community
-- Public APIs
-- AGPL
+- [Radio Browser Categories API](https://apis.io/apis/radio-browser/radio-browser-categories-api/) — Aggregated counts of countries, languages, tags, codecs, and states.
+- [Radio Browser Interactions API](https://apis.io/apis/radio-browser/radio-browser-interactions-api/) — Click counting, voting, and station submission.
+- [Radio Browser Service API](https://apis.io/apis/radio-browser/radio-browser-service-api/) — Server stats, mirror discovery, and configuration.
+- [Radio Browser Stations API](https://apis.io/apis/radio-browser/radio-browser-stations-api/) — Browse, search, and list radio stations.
 
-## Timestamps
+### Published properties
 
-- **Created:** 2026-05-28
-- **Modified:** 2026-05-28
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
 
-## APIs
+#### Agentic access (1)
 
-### Radio Browser API
+Which operations an agent can call, which act, and which need a human in the loop.
 
-Public REST API exposing internet radio stations, category aggregates (countries, states, languages, tags, codecs), click counting, voting, station submission, mirror discovery, and service statistics. Response formats include JSON, XML, CSV, M3U, PLS, XSPF, and TTL.
+- [Radio Browser Agentic Access](https://apis.io/agentic-access/radio-browser/radio-browser-agentic-access/)
 
-- **Human URL:** [https://api.radio-browser.info/](https://api.radio-browser.info/)
-- **Base URL:** `https://de1.api.radio-browser.info`
+#### JSON Schema (3)
 
-#### Tags
+The data models the API reads and writes.
 
-- Music
-- Radio
-- Streaming
+- [Category](https://apis.io/schemas/radio-browser/radio-browser-category/)
+- [Station](https://apis.io/schemas/radio-browser/radio-browser-station/)
+- [ServiceStats](https://apis.io/schemas/radio-browser/radio-browser-stats/)
 
-#### Properties
+#### JSON Structure (2)
 
-- [Documentation](https://api.radio-browser.info/)
-- [API Reference](https://docs.radio-browser.info/)
-- [OpenAPI](openapi/radio-browser-openapi.yml) — [OpenAPI Specification](https://spec.openapis.org/oas/latest.html)
-- [Postman Collection](collections/radio-browser.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/radio-browser.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
-- [JSON Schema](json-schema/radio-browser-station-schema.json) — [JSON Schema](https://json-schema.org/specification)
-- [JSON Schema](json-schema/radio-browser-category-schema.json) — [JSON Schema](https://json-schema.org/specification)
-- [JSON Schema](json-schema/radio-browser-stats-schema.json) — [JSON Schema](https://json-schema.org/specification)
-- [JSON Structure](json-structure/radio-browser-station-structure.json)
-- [JSON Structure](json-structure/radio-browser-category-structure.json)
-- [J S O N- L D](json-ld/radio-browser-context.jsonld)
-- [Example](examples/radio-browser-list-stations-example.json)
-- [Example](examples/radio-browser-search-stations-example.json)
-- [Example](examples/radio-browser-list-countries-example.json)
-- [Example](examples/radio-browser-list-tags-example.json)
-- [Example](examples/radio-browser-click-station-example.json)
-- [Example](examples/radio-browser-vote-station-example.json)
-- [Example](examples/radio-browser-get-stats-example.json)
-- [Authentication](https://docs.radio-browser.info/)
-- [Rate Limits](rate-limits/radio-browser-rate-limits.yml)
+Data models expressed in JSON Structure.
 
-## Common Properties
+- [Radio Browser Category Structure](https://apis.io/json-structure/radio-browser/radio-browser-category-structure/)
+- [Radio Browser Station Structure](https://apis.io/json-structure/radio-browser/radio-browser-station-structure/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Radio Browser Context](https://apis.io/jsonld/radio-browser/radio-browser-context/)
+
+#### Vocabulary (1)
+
+The provider's domain terms, defined.
+
+- [Radio Browser Vocabulary](https://apis.io/vocabularies/radio-browser/radio-browser-vocabulary/)
+
+#### Examples (3)
+
+Example requests and responses.
+
+- [Radio Browser Click Station Example](https://apis.io/examples/radio-browser/radio-browser-click-station-example/)
+- [Radio Browser Get Stats Example](https://apis.io/examples/radio-browser/radio-browser-get-stats-example/)
+- [Radio Browser Vote Station Example](https://apis.io/examples/radio-browser/radio-browser-vote-station-example/)
+
+#### Collections (5)
+
+Postman and Open Collection request collections.
+
+- [Radio Browser API](https://apis.io/collections/radio-browser/open-radio-browser/)
+- [Radio Browser Categories API](https://apis.io/collections/radio-browser/open-radio-browser-categories-api/)
+- [Radio Browser Categories Interactions API](https://apis.io/collections/radio-browser/open-radio-browser-interactions-api/)
+- [Radio Browser Categories Service API](https://apis.io/collections/radio-browser/open-radio-browser-service-api/)
+- [Radio Browser Categories Stations API](https://apis.io/collections/radio-browser/open-radio-browser-stations-api/)
+
+#### Governance rules (2)
+
+Spectral rulesets for the provider's contracts.
+
+- [Radio Browser — jsonschema rules](https://apis.io/rules/radio-browser/radio-browser-jsonschema-spectral-rules/)
+- [Radio Browser API Rules](https://apis.io/rules/radio-browser/radio-browser-rules/)
+
+#### Security (1)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [Radio Browser Domain Security](https://apis.io/security/radio-browser/radio-browser-domain-security/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [Radio Browser Plans Pricing](https://apis.io/plans/radio-browser/radio-browser-plans-pricing/)
+
+#### Rate limits (1)
+
+Published request limits.
+
+- [Radio Browser Rate Limits](https://apis.io/rate-limits/radio-browser/radio-browser-rate-limits/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
 
 - [Website](https://www.radio-browser.info/)
 - [Documentation](https://api.radio-browser.info/)
-- [API Reference](https://docs.radio-browser.info/)
-- [GitHub Organization](https://github.com/segler-alex)
-- [GitHub Repository](https://github.com/segler-alex/radiobrowser-api-rust)
-- [Source Code](https://gitlab.com/radiobrowser/radiobrowser-api-rust)
-- [Helm Charts](https://gitlab.com/radiobrowser/helm-charts)
-- [License](https://www.gnu.org/licenses/agpl-3.0.html)
-- [Spectral Rules](rules/radio-browser-rules.yml)
-- [Vocabulary](vocabulary/radio-browser-vocabulary.yml)
-- [Plans](plans/radio-browser-plans-pricing.yml)
-- [Rate Limits](rate-limits/radio-browser-rate-limits.yml)
-- [Public APIs Listing](https://github.com/public-apis/public-apis)
-- [SDK](https://github.com/ivandotv/radio-browser-api)
-- [SDK](https://github.com/andreztz/pyradios)
-- [SDK](https://github.com/sfuhrm/radiobrowser4j)
-- [SDK](https://github.com/nepodev/radio-browser)
-- [SDK](https://github.com/tomassasovsky/radio-browser-api.dart)
-- [SDK](https://github.com/adinan-cenci/radio-browser)
-- [SDK](https://hexdocs.pm/radio_browser/)
-- [Features](undefined)
-- [Use Cases](undefined)
-- [Integrations](undefined)
-- [Solutions](undefined)
+- [API reference](https://docs.radio-browser.info/)
+- [Blog](https://www.radio-browser.info/blog/)
+- [GitHub](https://github.com/segler-alex)
 
-## Maintainers
+## API Evangelist rating
 
-**FN:** Kin Lane
-**Email:** kin@apievangelist.com
+**Kin Score 37.6** — thin · rubric 0.24.0 · scored 2026-10-17
+
+| Facet | Score |
+|---|---|
+| Discoverability | 66.1 |
+| Contract quality | 55.6 |
+| Contract governance | 27.3 |
+| Operational transparency | 26.3 |
+| Developer ergonomics | 47.6 |
+| Access clarity | 5.3 |
+
+**Agent readiness 19.2** — agent-aware
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | derived (partial credit) |
+| Reversibility Documented | — |
+| MCP Server | — |
+| Auth Clarity | bearer (partial credit) |
+| Idempotency | — |
+| Error Semantics | — |
+| OpenAPI Examples | documented (partial credit) |
+| Rate Limit Signal | derived (partial credit) |
+| Event Surface Described | — |
+| Agent Skills | — |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | — |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+
+**Regulatory alignment 16.7** — Government & Public Sector
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/radio-browser/](https://apis.io/providers/radio-browser/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Radio Browser: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/radio-browser/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
